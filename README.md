@@ -11,7 +11,7 @@ User authentication and registration
 
 Responsive design
 
-# Features
+# Built with
 React
 
 Redux
@@ -27,6 +27,9 @@ MongoDB
 Bootstrap
 
 
+# Setup
+Copy `config.env.example` to `config.env` and add your own MongoDB details.
+
 # Usage
 Sign up for an account or log in with an existing one.
 
@@ -35,10 +38,3 @@ Create a new chat group or select an existing one.
 Start sending messages in real-time with other members of the chat group.
 
 Use emojis or share files by clicking on the respective icons.
-
-
-# License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-
-
